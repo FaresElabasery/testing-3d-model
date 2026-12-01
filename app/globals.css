@@ -18,3 +18,4 @@ html, body { height: 100%; background: #0b1020; color: #f2ead8; font-family: sys
 .apt { position: fixed; inset: 0; z-index: 20; background: #0b1020; }
 .back { left: 32px; bottom: 32px; padding: 10px 16px; border-radius: 999px; border: 1px solid #d9b26a; background: rgba(11,16,32,.85); color: #d9b26a; cursor: pointer; font: inherit; }
 .back:hover { background: #d9b26a; color: #0b1020; }
+.loading { position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%); color: #d9b26a; font-size: 14px; pointer-events: none; }
