@@ -11,6 +11,9 @@
 - `lib/tower.ts`: أرقام الموديل (ارتفاع الدور 3.25م، أول بلاطة 6.32م) ومواضع الكاميرا.
 - `components/Floor.tsx`: بيلوّن ويبهّت الدور. `components/Scene.tsx`: تحميل الـ GLB والكاميرا.
 
+- الدور 1 ← "شوف شقة A من جوه": عرض 3D من فوق (`components/ApartmentViewer.tsx` + `public/models/apt-F01-A.glb`).
+- لتعديل الفرش: افتح `tools/SkyVista-interior.blend` وشغّل `tools/furnish_f01a.py` من تبويب Scripting (بيبني الفرش ويصدّر الـ GLB).
+
 ## لو عدّلت الموديل في Blender
     python tools/export_blender.py   # محتاج: pip install bpy، وملف SkyVista.blend جنب السكريبت
 السكريبت بيدمج كل دور في mesh واحد ويستبعد Apartment footprint (الإنتيريور هييجي بملفات منفصلة لكل شقة).

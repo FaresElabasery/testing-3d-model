@@ -1,0 +1,20 @@
+* { box-sizing: border-box; margin: 0; }
+html, body { height: 100%; background: #0b1020; color: #f2ead8; font-family: system-ui, "Segoe UI", Tahoma, sans-serif; }
+.stage { position: fixed; inset: 0; }
+.hud { position: absolute; z-index: 2; }
+.title { top: 24px; right: 32px; pointer-events: none; }
+.title h1 { font-family: Georgia, serif; font-weight: 400; letter-spacing: .04em; font-size: 28px; color: #d9b26a; }
+.title p { margin-top: 6px; opacity: .75; font-size: 14px; }
+.rail { left: 24px; top: 50%; transform: translateY(-50%); display: flex; flex-direction: column; gap: 2px; }
+.rail button { width: 18px; height: 8px; border: 0; border-radius: 2px; background: rgba(242,234,216,.25); cursor: pointer; transition: all .15s; }
+.rail button.on, .rail button:hover { width: 30px; background: #d9b26a; }
+.panel { left: 32px; bottom: 32px; width: 320px; padding: 20px; border-radius: 16px; background: rgba(20,26,50,.72); backdrop-filter: blur(14px); border: 1px solid rgba(217,178,106,.35); }
+.panel h2 { color: #d9b26a; font-weight: 500; margin-bottom: 8px; }
+.panel p { font-size: 14px; opacity: .8; line-height: 1.7; margin-bottom: 16px; }
+.panel button { padding: 10px 16px; border-radius: 999px; border: 1px solid #d9b26a; background: transparent; color: #d9b26a; cursor: pointer; font: inherit; }
+.panel button:hover { background: #d9b26a; color: #0b1020; }
+.tip { white-space: nowrap; padding: 6px 12px; border-radius: 999px; background: rgba(11,16,32,.85); border: 1px solid #d9b26a; color: #d9b26a; font-size: 13px; transform: translate(0,-50%); }
+.panel button.primary { display: block; margin-bottom: 10px; background: #d9b26a; color: #0b1020; }
+.apt { position: fixed; inset: 0; z-index: 20; background: #0b1020; }
+.back { left: 32px; bottom: 32px; padding: 10px 16px; border-radius: 999px; border: 1px solid #d9b26a; background: rgba(11,16,32,.85); color: #d9b26a; cursor: pointer; font: inherit; }
+.back:hover { background: #d9b26a; color: #0b1020; }
